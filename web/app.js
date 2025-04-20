@@ -194,6 +194,15 @@ const PDFViewerApplication = {
 
     // Ensure that `Preferences`, and indirectly `AppOptions`, have initialized
     // before creating e.g. the various viewer components.
+    // Add security settings
+    AppOptions.set("enablePrint", false);
+    AppOptions.set("enableDownload", false);
+    AppOptions.set("enableCopy", false);
+    AppOptions.set("disableTextLayer", true);
+    AppOptions.set("textLayerMode", 0);
+    AppOptions.set("enableEditor", false);
+    AppOptions.set("enableAnnotationEditing", false);
+    AppOptions.set("enableAnnotationTools", false);
     try {
       await this.preferences.initializedPromise;
     } catch (ex) {

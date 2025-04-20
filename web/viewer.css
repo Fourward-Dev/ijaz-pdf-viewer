@@ -131,6 +131,21 @@
   --editorParams-stampAddImage-icon: url(images/toolbarButton-zoomIn.svg);
 }
 
+.textLayer {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  pointer-events: none !important;
+}
+
+#viewerContainer {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
 :root:dir(rtl) {
   --dir-factor: -1;
   /*#if !MOZCENTRAL*/
